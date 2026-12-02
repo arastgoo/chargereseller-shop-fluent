@@ -171,7 +171,6 @@
                 <section class="guide-content active" data-kind="topup">
                     <p class="text-grey">
                         در این روش، پس از خرید، گوشی شما به صورت مستقیم شارژ می شود و نیاز به ورود رمز شارژ نیست.
-                        ضمناً شما از این روش می توانید وایمکس ایرانسل را نیز شارژ نمایید.
                     </p>
                     <p class="font-bold">مراحل خرید:</p>
                     <p class="text-grey">1. وارد کردن شماره موبایل</p>
@@ -315,7 +314,8 @@
                             </label>
                         </div>
                         <button class="btn btn-transparent dialog-toggle b-radius-1 font-4 text-grey purchase-select"
-                                data-dialog="TopUpDialog">
+                                data-dialog="TopUpDialog" data-required-param="dataType"
+                                data-required-param-message="لطفا ابتدا شماره موبایل معتبر وارد کنید.">
                             <span class="text-grey" data-placeholder-name="topup">انتخاب مبلغ شارژ</span>
                             <i class="fas fa-money-bill-alt  font-2"></i>
                         </button>
@@ -324,12 +324,12 @@
                                     class="b-radius-1 text-right"
                                     type="number"
                                     autocomplete="off"
-                                    min="500"
-                                    max="50000"
+                                    min="50000"
+                                    max="500000"
                                     step="500"
-                                    value="500"
+                                    value="50000"
                                     data-name="custom-amount"
-                                    maxlength="5"
+                                    maxlength="6"
                             />
                             <label class="font-4 font-medium" title="09" data-title="ورود مبلغ (تومان)"></label>
                         </div>
@@ -346,23 +346,11 @@
                         </div>
                     </div>
                     <div class="purchase-options mtn">
-                        <label class="custom-radio dialog-toggle-item" data-name="Type" data-value="MTN!"
-                               data-placeholder-element="">
-                            <input type="checkbox" name="radio">
-                            <span class="checkmark"></span>
-                            <p class="text-grey font-4 font-medium">شارژ شگفت انگیز</p>
-                        </label>
                         <label class="custom-radio dialog-toggle-item" data-name="Type" data-value="MTN#"
                                data-placeholder-element="">
                             <input type="checkbox" name="radio">
                             <span class="checkmark"></span>
                             <p class="text-grey font-4 font-medium">قبض(شارژ) دائمی ایرانسل</p>
-                        </label>
-                        <label class="custom-radio dialog-toggle-item" data-name="Type" data-value="WiMax"
-                               data-placeholder-element="">
-                            <input type="checkbox" name="radio">
-                            <span class="checkmark"></span>
-                            <p class="text-grey font-4 font-medium">شارژ وایمکس</p>
                         </label>
                     </div>
                     <div class="purchase-options rtl">
@@ -858,24 +846,7 @@
     <div class="dialog-box b-radius-1 dialog-small">
         <h3 class="text-grey dialog-heading">انتخاب مبلغ شارژ</h3>
         <ul class="dialog-list mb-auto">
-            <li class="dialog-toggle-item" data-placeholder-element="topup" data-name="Amount" data-value="1000">1000
-                تومان
-            </li>
-            <li class="dialog-toggle-item" data-placeholder-element="topup" data-name="Amount" data-value="2000">2000
-                تومان
-            </li>
-            <li class="dialog-toggle-item" data-placeholder-element="topup" data-name="Amount" data-value="5000">5000
-                تومان
-            </li>
-            <li class="dialog-toggle-item" data-placeholder-element="topup" data-name="Amount" data-value="10000">10000
-                تومان
-            </li>
-            <li class="dialog-toggle-item" data-placeholder-element="topup" data-name="Amount" data-value="20000">20000
-                تومان
-            </li>
-            <li class="dialog-toggle-item" data-placeholder-element="topup" data-name="Amount"
-                data-value="custom-amount">مبلغ دلخواه
-            </li>
+            <!-- filled by js/script.js from the live price webservice -->
         </ul>
     </div>
 </div>
@@ -883,21 +854,7 @@
     <div class="dialog-box b-radius-1 dialog-small">
         <h3 class="text-grey dialog-heading ">انتخاب مبلغ کارت شارژ</h3>
         <ul class="dialog-list mb-auto">
-            <li class="dialog-toggle-item" data-placeholder-element="pin" data-name="ProductId" data-value="1000">1000
-                تومان
-            </li>
-            <li class="dialog-toggle-item" data-placeholder-element="pin" data-name="ProductId" data-value="2000">2000
-                تومان
-            </li>
-            <li class="dialog-toggle-item" data-placeholder-element="pin" data-name="ProductId" data-value="5000">5000
-                تومان
-            </li>
-            <li class="dialog-toggle-item" data-placeholder-element="pin" data-name="ProductId" data-value="10000">10000
-                تومان
-            </li>
-            <li class="dialog-toggle-item" data-placeholder-element="pin" data-name="ProductId" data-value="20000">20000
-                تومان
-            </li>
+            <!-- filled by js/script.js from the live price webservice -->
         </ul>
     </div>
 </div>
@@ -980,7 +937,6 @@
         <section class="guide-content active" data-kind="topup">
             <p class="text-grey">
                 در این روش، پس از خرید، گوشی شما به صورت مستقیم شارژ می شود و نیاز به ورود رمز شارژ نیست.
-                ضمناً شما از این روش می توانید وایمکس ایرانسل را نیز شارژ نمایید.
             </p>
             <p class="font-bold">مراحل خرید:</p>
             <p class="text-grey">1. وارد کردن شماره موبایل</p>
@@ -1079,6 +1035,6 @@
 <script src="js/jquery-3.2.1.min.js"></script>
 <script src="js/ion.rangeSlider.min.js"></script>
 <script src="js/sweetalert.min.js"></script>
-<script src="js/script.min.js?v=1.8"></script>
+<script src="js/script.min.js?v=2.4"></script>
 </body>
 </html>
