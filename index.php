@@ -1035,6 +1035,6 @@
 <script src="js/jquery-3.2.1.min.js"></script>
 <script src="js/ion.rangeSlider.min.js"></script>
 <script src="js/sweetalert.min.js"></script>
-<script src="js/script.min.js?v=2.4"></script>
+<script src="js/script.min.js?v=2.5"></script>
 </body>
 </html>
