@@ -1020,7 +1020,7 @@
     <input type="text" name="data[issuer]" id="dataIssuer" value="">
     <input type="hidden" name="data[paymentDetails]" value="true">
     <input type="text" name="data[redirectToPage]" value="true">
-    <input type="text" name="data[scriptVersion]" value="Script-fluent-1.7">
+    <input type="text" name="data[scriptVersion]" value="Script-fluent-1.8">
     <input type="text" name="data[firstOutputType]" value="json">
     <input type="hidden" name="data[isTarabord]" id="dataIsTarabord" >
     <input type="text" name="data[secondOutputType]" value="get">
